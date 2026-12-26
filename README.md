@@ -152,4 +152,4 @@ DeskPet-JL/
 
 ## 📄 License
 
-代码以 [MIT](LICENSE) 发布。素材来自作者提供的照片，随仓库仅作示例。
+代码以 [MIT + No Capture License 1.1（MITNC-1.1）](LICENSE) 许可发布。MITNC-1.1 是 source-available 许可，不是 OSI 认证的开源许可证。素材来自作者提供的照片，随仓库仅作示例，不因本许可证被授予额外权利。
